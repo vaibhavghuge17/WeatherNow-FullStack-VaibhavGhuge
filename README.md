@@ -13,6 +13,15 @@ WeatherNow is a full-stack weather application that provides real-time weather i
 - Responsive user interface.
 - Real-time weather data using Open-Meteo API.
 
+## 📸 Project Screenshots
+
+### Weather Application – Home Page
+![Weather Home](weather-home.png)
+
+### Weather Application – Weather Result
+![Weather Result](weather-result.png)
+
+
 ## 🛠️ Technologies Used
 
 **Frontend:**
