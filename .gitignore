@@ -1,0 +1,31 @@
+
+# Java / Spring Boot
+**/target/
+**/.mvn/wrapper/maven-wrapper.jar
+
+# Angular
+**/node_modules/
+**/.angular/
+**/dist/
+
+# IDE
+**/.vscode/
+**/.idea/
+
+# Environment files
+**/.env
+**/.env.*
+!.env.example
+
+# Duplicate folders and ZIP
+/weather-backend - Copy/
+/weather-frontend - Copy/
+/weather-backend.zip
+
+# Unused backend files from project root
+/.mvn/
+/src/
+/pom.xml
+/mvnw
+/mvnw.cmd
+/HELP.md
