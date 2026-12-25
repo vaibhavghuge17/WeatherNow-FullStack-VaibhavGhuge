@@ -19,7 +19,7 @@ export interface WeatherResponse {
 })
 export class WeatherService {
 
-  private apiUrl = 'http://localhost:8080/api/weather';
+  private apiUrl = 'https://weathernow-fullstack-vaibhavghuge.onrender.com/api/weather';
 
   constructor(private http: HttpClient) {}
 
