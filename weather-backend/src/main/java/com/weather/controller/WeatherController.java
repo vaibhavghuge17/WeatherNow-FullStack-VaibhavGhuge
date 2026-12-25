@@ -12,8 +12,10 @@ import com.weather.service.WeatherService;
 import org.springframework.web.bind.annotation.CrossOrigin;
 
 
-@CrossOrigin(origins = "http://localhost:4200")
-
+@CrossOrigin(origins = {
+    "http://localhost:4200",
+    "https://weathernow-fullstack-vaibhavghuge-1.onrender.com"
+})
 @RestController
 public class WeatherController {
 
